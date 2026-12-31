@@ -49,7 +49,7 @@ nav ul li a {
 }
 
 .first-section {
-    background-image: url("/headphones/images/headphones_hero_1.jpg");
+    background-image: url("images/headphones_hero_1.jpg");
     background-size: cover;
     background-position: center;
     margin-top: -80px;
@@ -154,7 +154,7 @@ nav ul li a {
 }
 .third-section{
     padding: 0px 10%;
-    background-image: url(/headphones/images/headphones_hero_2.jpg);
+    background-image: url(images/headphones_hero_2.jpg);
     background-position: center;
     background-size: cover;
     text-align: center;
@@ -447,4 +447,10 @@ footer .hiddenicon{
         padding-top: 50px;
     }
     
+}
+
+/* Polish: smooth in-page navigation and visible keyboard focus */
+html { scroll-behavior: smooth; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid #ff6565; outline-offset: 2px;
 }
